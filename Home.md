@@ -6,3 +6,8 @@ tapir is a script-loading system which lets you create JavaScript plugins for th
 ### downloads
 * Stable releases are available on [Ore](https://ore.spongepowered.org/Luck/tapir)
 * Development builds are available from [Jenkins](https://ci.lucko.me/job/tapir/)
+
+
+### tutorials
+
+The tutorial series for tapir is listed in the sidebar.
