@@ -1,6 +1,6 @@
 The Sponge API has a number of "events" which we can subscribe to. This means that some of our code will run every time a certain event happens.
 
-A full list of all available events can be found [here](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/Event.html), under the **All Known Subinterfaces** section.
+A full list of all available events can be found [here](https://jd.spongepowered.org/7.2.0/org/spongepowered/api/event/Event.html), under the **All Known Subinterfaces** section.
 
 For this example, I'm going to create a listener for the [`ClientConnectionEvent.Join`](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Join.html) event. As the JavaDocs explain, this event is "called" (it happens) when *a Player joins the World for the first time after their initial connection*. We can use this event to run code when a player logs in.
 
